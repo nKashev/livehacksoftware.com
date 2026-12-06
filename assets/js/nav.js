@@ -69,7 +69,7 @@
     
     // Initialize navigation
     function initNav() {
-        document.body.insertAdjacentHTML('afterbegin', navHTML);
+        if (!document.querySelector('nav.navbar')) document.body.insertAdjacentHTML('afterbegin', navHTML); // Jekyll include renders it
         setActivePage();
         setLanguageLink();
         initLanguageSwitchScrollPreservation(); // НОВО: Добавяме функцията

@@ -55,16 +55,18 @@
 		<meta name="twitter:image" content="https://lifehacksoftware.com/assets/images/og-lifehacksoftware-seo-web.png">
 		
         <!-- CSS and favicon -->
+		<link rel="preload" as="image" href="/assets/images/lifehack_hands.webp" type="image/webp" fetchpriority="high">
 		<link rel="stylesheet" href="/assets/css/style.css">
 		<link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
 		
         <!-- JS -->
-		<script src="/assets/js/nav.js"></script>
-		<script src="/assets/js/chat.js"></script>
-		<script src="/assets/js/main.js"></script>
-		<script src="/assets/js/footer.js"></script>
+		<script src="/assets/js/nav.js" defer></script>
+		<script src="/assets/js/chat.js" defer></script>
+		<script src="/assets/js/main.js" defer></script>
+		<script src="/assets/js/footer.js" defer></script>
 	</head>
 	<body>
+		{% include nav.html %}
 		<!-- Hero Section -->
 		<header class="hero">
 			<div class="container">
@@ -111,7 +113,7 @@
 					</a>
 					<!-- Client 5 -->
 					<a href="https://bookings.reformeracademy.pro/panther-pilates/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/panther_logo.png" alt="Реформър Пилатес Студио Panther" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/panther_logo.webp" alt="Реформър Пилатес Студио Panther" loading="lazy"></span>
 						<span class="client-logo-name">Panther Pilates</span>
 					</a>
 					<!-- Client 6 -->
@@ -141,12 +143,12 @@
 					</a>
 					<!-- Client 11 -->
 					<a href="https://bookings.reformeracademy.pro/tn-reformer/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/tn_logo.png" alt="TN Реформър Пилатес Студио" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/tn_logo.webp" alt="TN Реформър Пилатес Студио" loading="lazy"></span>
 						<span class="client-logo-name">TN Pilates</span>
 					</a>
 					<!-- Client 12 -->
 					<a href="https://bookings.reformeracademy.pro/so-personal-by-margo/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/Margo_logo.png" alt="So Personal by Margo Реформър Пилатес Студио" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/Margo_logo.webp" alt="So Personal by Margo Реформър Пилатес Студио" loading="lazy"></span>
 						<span class="client-logo-name">So Personal by Margo</span>
 					</a>
 					<!-- Client 13 -->
@@ -170,11 +172,11 @@
 						<span class="client-logo-name">BioRed Reformer</span>
 					</a>
 					<!-- Client 17 -->
-					<a href="https://bookings.reformeracademy.pro/biored-reformer/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/reformer_q.svg" alt="Реформър Q Пилатес Студио - некоректни" loading="lazy"></span>
+					<a href="https://reformer-pilates.bg/" target="_blank" rel="noopener" class="client-logo">
+						<span class="client-logo-img"><img src="/assets/images/clients/reformer_q.svg" alt="Реформър Q Пилатес Студио" loading="lazy"></span>
 						<span class="client-logo-name">Reformer Q</span>
 					</a><!-- Client 18 -->
-					<a href="https://bookings.reformeracademy.pro/biored-reformer/" target="_blank" rel="noopener" class="client-logo">
+					<a href="https://bookings.reformeracademy.pro/the-movement/" target="_blank" rel="noopener" class="client-logo">
 						<span class="client-logo-img"><img src="/assets/images/clients/the-movement-logo-dark.webp" alt="The Movement Реформър Пилатес Студио и Червена светлина Казанлък" loading="lazy"></span>
 						<span class="client-logo-name">The Movement</span>
 					</a>
@@ -378,6 +380,32 @@
 						</p>
 						<a href="/services/#meta" class="service-link">Научете повече →</a>
 					</div>
+					<div class="service-card">
+						<div class="service-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="12" r="10"></circle>
+								<circle cx="12" cy="12" r="6"></circle>
+								<circle cx="12" cy="12" r="2"></circle>
+							</svg>
+						</div>
+						<h3>Google Ads реклама</h3>
+						<p>Реклама в Google точно когато клиентът търси вашата услуга, с правилно настроени конверсии.</p>
+						<a href="/services/#google-ads" class="service-link">Научете повече →</a>
+					</div>
+					<div class="service-card">
+						<div class="service-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<line x1="18" y1="20" x2="18" y2="10"></line>
+								<line x1="12" y1="20" x2="12" y2="4"></line>
+								<line x1="6" y1="20" x2="6" y2="14"></line>
+							</svg>
+						</div>
+						<h3>Проследяване и конверсии</h3>
+						<p>GA4, Google Tag Manager и Meta Pixel, за да знаете коя реклама носи клиенти.</p>
+						<a href="/services/#tracking" class="service-link">Научете повече →</a>
+					</div>
 				</div>
 			</div>
 		</section>
@@ -391,5 +419,6 @@
 				</div>
 			</div>
 		</section>
+		{% include footer.html %}
 	</body>
 </html>

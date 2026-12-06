@@ -53,16 +53,18 @@
 		<meta name="twitter:image" content="https://lifehacksoftware.com/assets/images/og-lifehacksoftware-seo-web.png">
 		
         <!-- CSS and favicon -->
+		<link rel="preload" as="image" href="/assets/images/lifehack_hands.webp" type="image/webp" fetchpriority="high">
 		<link rel="stylesheet" href="/assets/css/style.css">
 		<link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
 		
         <!-- JS -->
-		<script src="/assets/js/nav.js"></script>
-		<script src="/assets/js/chat.js"></script>
-		<script src="/assets/js/main.js"></script>
-		<script src="/en/assets/js/footer.js"></script>
+		<script src="/assets/js/nav.js" defer></script>
+		<script src="/assets/js/chat.js" defer></script>
+		<script src="/assets/js/main.js" defer></script>
+		<script src="/en/assets/js/footer.js" defer></script>
 	</head>
 	<body>
+		{% include nav.html %}
 		<!-- Hero Section -->
 		<header class="hero">
 			<div class="container">
@@ -107,7 +109,7 @@
 					</a>
 					<!-- Client 5 -->
 					<a href="https://bookings.reformeracademy.pro/panther-pilates/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/panther_logo.png" alt="Reformer Pilates Studio Panther" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/panther_logo.webp" alt="Reformer Pilates Studio Panther" loading="lazy"></span>
 						<span class="client-logo-name">Panther Pilates</span>
 					</a>
 					<!-- Client 6 -->
@@ -137,12 +139,12 @@
 					</a>
 					<!-- Client 11 -->
 					<a href="https://bookings.reformeracademy.pro/tn-reformer/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/tn_logo.png" alt="TN Reformer Pilates Studio" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/tn_logo.webp" alt="TN Reformer Pilates Studio" loading="lazy"></span>
 						<span class="client-logo-name">TN Pilates</span>
 					</a>
 					<!-- Client 12 -->
 					<a href="https://bookings.reformeracademy.pro/so-personal-by-margo/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/Margo_logo.png" alt="So Personal by Margo Reformer Pilates Studio" loading="lazy"></span>
+						<span class="client-logo-img"><img src="/assets/images/clients/Margo_logo.webp" alt="So Personal by Margo Reformer Pilates Studio" loading="lazy"></span>
 						<span class="client-logo-name">So Personal by Margo</span>
 					</a>
 					<!-- Client 13 -->
@@ -166,11 +168,11 @@
 						<span class="client-logo-name">BioRed Reformer</span>
 					</a>
 					<!-- Client 17 -->
-					<a href="https://bookings.reformeracademy.pro/biored-reformer/" target="_blank" rel="noopener" class="client-logo">
-						<span class="client-logo-img"><img src="/assets/images/clients/reformer_q.svg" alt="Reformer Q Pilates Studio - incorrect" loading="lazy"></span>
+					<a href="https://reformer-pilates.bg/" target="_blank" rel="noopener" class="client-logo">
+						<span class="client-logo-img"><img src="/assets/images/clients/reformer_q.svg" alt="Reformer Q Pilates Studio" loading="lazy"></span>
 						<span class="client-logo-name">Reformer Q</span>
 					</a><!-- Client 18 -->
-					<a href="https://bookings.reformeracademy.pro/biored-reformer/" target="_blank" rel="noopener" class="client-logo">
+					<a href="https://bookings.reformeracademy.pro/the-movement/" target="_blank" rel="noopener" class="client-logo">
 						<span class="client-logo-img"><img src="/assets/images/clients/the-movement-logo-dark.webp" alt="The Movement Reformer Pilates Studio and Red Light Kazanlak" loading="lazy"></span>
 						<span class="client-logo-name">The Movement</span>
 					</a>
@@ -365,6 +367,32 @@
 						<p>Effective advertising campaigns on Facebook and Instagram for maximum return on investment.</p>
 						<a href="/en/services/#meta" class="service-link">Learn more →</a>
 					</div>
+					<div class="service-card">
+						<div class="service-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="12" r="10"></circle>
+								<circle cx="12" cy="12" r="6"></circle>
+								<circle cx="12" cy="12" r="2"></circle>
+							</svg>
+						</div>
+						<h3>Google Ads</h3>
+						<p>Ads on Google exactly when clients search for your service, with correct conversion tracking.</p>
+						<a href="/en/services/#google-ads" class="service-link">Learn more →</a>
+					</div>
+					<div class="service-card">
+						<div class="service-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+								<line x1="18" y1="20" x2="18" y2="10"></line>
+								<line x1="12" y1="20" x2="12" y2="4"></line>
+								<line x1="6" y1="20" x2="6" y2="14"></line>
+							</svg>
+						</div>
+						<h3>Tracking and conversions</h3>
+						<p>GA4, Google Tag Manager and Meta Pixel, so you know which ad brings clients.</p>
+						<a href="/en/services/#tracking" class="service-link">Learn more →</a>
+					</div>
 				</div>
 			</div>
 		</section>
@@ -378,5 +406,6 @@
 				</div>
 			</div>
 		</section>
+		{% include footer.html %}
 	</body>
 </html>

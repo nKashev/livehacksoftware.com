@@ -50,13 +50,14 @@
         <link rel="stylesheet" href="/assets/css/style.css">
 		<link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
 		
-        <script src="/assets/js/nav.js"></script>
-		<script src="/assets/js/chat.js"></script>
-		<script src="/assets/js/main.js"></script>
-		<script src="/assets/js/form.js"></script>
-		<script src="/assets/js/footer.js"></script>
+        <script src="/assets/js/nav.js" defer></script>
+		<script src="/assets/js/chat.js" defer></script>
+		<script src="/assets/js/main.js" defer></script>
+		<script src="/assets/js/form.js" defer></script>
+		<script src="/assets/js/footer.js" defer></script>
 	</head>
 	<body>
+		{% include nav.html %}
 		<header class="page-header">
 			<div class="container">
 				<h1>Свържете се с нас</h1>
@@ -141,5 +142,6 @@
 				</div>
 			</div>
 		</section>
+		{% include footer.html %}
 	</body>
 </html>

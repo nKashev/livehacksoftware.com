@@ -35,6 +35,11 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      # Cache busting: new version number on every deploy, so browsers never keep old CSS/JS
+      - name: Version CSS and JS
+        run: |
+          sudo chown -R "$(id -u)" _site
+          find _site -name '*.html' -exec sed -i -E 's#((src|href)="/(en/)?assets/(js|css)/[A-Za-z0-9_-]+\.(js|css))"#\1?v=${{ github.run_number }}"#g' {} +
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 

@@ -56,12 +56,13 @@
     <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
 
     <!-- JS -->
-    <script src="/assets/js/nav.js"></script>
-    <script src="/assets/js/chat.js"></script>
-    <script src="/assets/js/main.js"></script>
-    <script src="/en/assets/js/footer.js"></script>
+    <script src="/assets/js/nav.js" defer></script>
+    <script src="/assets/js/chat.js" defer></script>
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/en/assets/js/footer.js" defer></script>
 </head>
 <body>
+		{% include nav.html %}
     <header class="page-header">
         <div class="container">
             <h1>Our Services</h1>
@@ -123,8 +124,35 @@
                     <li>Targeting and audience</li>
                     <li>A/B testing and optimization</li>
                     <li>Remarketing campaigns</li>
+                    <li>Meta Pixel and Conversions API setup</li>
                     <li>Analytics and reports</li>
                     <li>Budget management</li>
+                </ul>
+
+                <h2 id="google-ads">Google Ads</h2>
+                <p>Show up on Google exactly when a client searches for your service. We set up campaigns so every euro you spend can be traced to a lead, a call or a sale.</p>
+
+                <h3>Google Ads services:</h3>
+                <ul>
+                    <li>Keyword and competitor research</li>
+                    <li>Search, Performance Max and remarketing campaigns</li>
+                    <li>Conversion setup: GA4 key events, import to Google Ads, Enhanced Conversions</li>
+                    <li>Consent Mode v2, GDPR compliant</li>
+                    <li>Ad texts and landing pages that sell</li>
+                    <li>Monthly optimization and a clear report</li>
+                </ul>
+
+                <h2 id="tracking">Tracking and conversions</h2>
+                <p>If you do not know which ads bring clients, you are paying blind. We set up tracking so every lead, call and order is counted correctly in Google and Meta.</p>
+
+                <h3>What is included:</h3>
+                <ul>
+                    <li>Google Analytics 4 and Google Tag Manager</li>
+                    <li>Meta Pixel and Conversions API</li>
+                    <li>Events for forms, calls, WhatsApp, email and purchases</li>
+                    <li>Cookie banner and Consent Mode v2 (GDPR)</li>
+                    <li>Audit of existing tracking: why your ads show 0 conversions</li>
+                    <li>Testing of every event before launch, with a QA approach</li>
                 </ul>
 
                 <h2>Why choose our services?</h2>
@@ -143,5 +171,6 @@
             </div>
         </div>
     </section>
-</body>
+	{% include footer.html %}
+	</body>
 </html>

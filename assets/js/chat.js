@@ -177,7 +177,7 @@
             <!-- Chat Button 1 -->
             <div class="chat-button" id="chat-button-1" style="background-color: white; border: 1px solid #000;">
                 <a href="tel:+359899807751" target="_blank">
-					<i class="fa-solid fa-phone fa-xl" style="color: #000000;"></i>
+					<svg class="lh-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:32px;height:32px;vertical-align:middle"><path fill="#000" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
             	</a>
                 <div class="chat-label">Телефон</div>
             </div>
@@ -236,9 +236,9 @@
 
         <!-- Activator Button -->
         <div class="chat-activator" id="chat-activator">
-            <i class="fas fa-comments profile-img"></i>
+            <svg class="lh-icon profile-img" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2z"/></svg>
             <!-- <img class="profile-img" src="images/logo.svg" alt="Chat options"> -->
-            <i class="fas fa-times close-icon"></i>
+            <svg class="lh-icon close-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
         </div>
     `;
     

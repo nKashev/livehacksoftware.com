@@ -39,7 +39,7 @@
                 <div class="footer-bottom">
                     <div class="social-links">
                         <a href="https://www.linkedin.com/company/lifehack-software" target="_blank" aria-label="LinkedIn">
-                            <i class="fa-brands fa-linkedin fa-xl" style="color: #0077B5;"></i>
+                            <svg class="lh-icon lh-icon-xl" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0077B5"/><path fill="#fff" d="M5.3 9.3h2.9V19H5.3zM6.8 4.8a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4zM10 9.3h2.8v1.3h.1c.4-.7 1.4-1.5 2.8-1.5 3 0 3.5 2 3.5 4.5V19h-2.9v-4.8c0-1.1 0-2.6-1.6-2.6s-1.8 1.2-1.8 2.5V19H10z"/></svg>
                         </a>
                     </div>
                     <p>&nbsp;</p>
@@ -48,17 +48,17 @@
                 </div>
             </div>
         </footer>
-		<div id="cookie-banner" class="cookie-banner">
-  				<div class="cookie-content">
+		<div id="lh-notice" class="lh-notice">
+  				<div class="lh-notice-content">
     
-    			<div class="cookie-text">
+    			<div class="lh-notice-text">
       				We use cookies to analyze and improve our service.
-      				<a href="/privacy-policy" style="color: var(--primary);">Learn more</a>
+      				<a href="/en/privacy/" style="color: var(--primary);">Learn more</a>
     			</div>
 
-    			<div class="cookie-actions">
-      				<button class="cookie-btn accept" onclick="acceptCookies()">I accept</button>
-      				<button class="cookie-btn reject" onclick="rejectCookies()">I decline</button>
+    			<div class="lh-notice-actions">
+      				<button class="lh-notice-btn accept" onclick="acceptCookies()">I accept</button>
+      				<button class="lh-notice-btn reject" onclick="rejectCookies()">I decline</button>
     			</div>
 
   			</div>
@@ -96,6 +96,7 @@
     // Initialize footer when DOM is ready
     function initFooter() {
         // Insert footer at the end of body
+        if (document.querySelector('footer.footer')) return; // rendered by Jekyll include
         document.body.insertAdjacentHTML('beforeend', footerHTML);
         document.body.insertAdjacentHTML('beforeend', schemaHTML);
         
